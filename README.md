@@ -1,7 +1,7 @@
 # Vrinda-Store-Data-Analysis
-Excel Dashboard and sales data analysis project ( 2024 )
+Excel Dashboard and sales data analysis project 
 
-# Vrinda Store Data Analysis (2024)
+# Vrinda Store Data Analysis 
 
 ## Project Overview
 This project focuses on analyzing Vrinda Store's 2024 sales data using Microsoft Excel.
